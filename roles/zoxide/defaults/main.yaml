@@ -1,4 +1,4 @@
-zoxide_v: v0.10.0
+zoxide_v: v0.11.0
 
 _zoxide_nov: "{{ zoxide_v | regex_replace('^v', '') }}"
 

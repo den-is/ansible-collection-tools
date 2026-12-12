@@ -1,4 +1,4 @@
-shellcheck_v: v0.11.0
+shellcheck_v: v0.12.0
 
 _shellcheck_nov: "{{ shellcheck_v | regex_replace('^v', '') }}"
 
