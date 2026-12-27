@@ -1,4 +1,4 @@
-opentofu_v: v1.13.11
+opentofu_v: v1.13.13
 
 _opentofu_sys_map:
   Darwin: darwin

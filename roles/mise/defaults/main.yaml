@@ -1,4 +1,4 @@
-mise_v: v2026.12.7
+mise_v: v2026.12.19
 
 _mise_nov: "{{ mise_v | regex_replace('^v', '') }}"
 
